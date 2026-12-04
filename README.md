@@ -87,7 +87,7 @@ The main objective of this project is to develop a visually appealing and easy-t
 
 **Karan Waykar**
 
-- GitHub: https://github.com/Karanwaykar
+- GitHub: https://github.com/nihal9730
 
 ---
 
